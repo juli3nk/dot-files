@@ -28,7 +28,6 @@ declare -a apps=(
   "cosign"
   "flux2"
   "github:juli3nk/dotfiles@v2.0.0"
-  "eza"
   "github-cli"
   "helm"
   "jq"

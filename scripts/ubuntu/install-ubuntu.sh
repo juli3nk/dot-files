@@ -121,6 +121,7 @@ sudo apt install --no-install-recommends --yes \
   cryptsetup \
   gnupg \
   openssl \
+  eza \
   btop \
   bmon \
   htop \
@@ -132,7 +133,6 @@ sudo apt install --no-install-recommends --yes \
   universal-ctags \
   duf \
   hyperfine \
-  jq \
   moreutils \
   most \
   procs \
