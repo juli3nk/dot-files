@@ -4,8 +4,8 @@
 
 # Notify with a custom icon (random from Avbl if available, fallback to avatar)
 main() {
-    local base_dir="$HOME/Pictures/DCIM/Avbl"
-    local default_icon="$HOME/dotfiles/assets/avatar.jpg"
+    local base_dir="${HOME}/Pictures/DCIM/Avbl"
+    local default_icon="${HOME}/dotfiles/assets/avatar.jpg"
     local icon
 
     if [[ -d "$base_dir" ]]; then
