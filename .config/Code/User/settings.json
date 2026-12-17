@@ -5,7 +5,7 @@
   //  - error: Sends general error telemetry and crash reports.
   //  - crash: Sends OS level crash reports.
   //  - off: Disables all product telemetry.
-  "telemetry.telemetryLevel": off",
+  "telemetry.telemetryLevel": "off",
 
   // Editor
 
@@ -161,7 +161,7 @@
   "editor.cursorWidth": 0,
 
   // Controls whether inline color decorations should be shown using the default document color provider
-  "editor.defaultColorDecorators": false,
+  "editor.defaultColorDecorators": "never",
 
   // Defines a default folding range provider that takes precedence over all other folding range providers. Must be the identifier of an extension contributing a folding range provider.
   "editor.defaultFoldingRangeProvider": null,
@@ -345,7 +345,7 @@
   "editor.hover.delay": 300,
 
   // Controls whether the hover is shown.
-  "editor.hover.enabled": true,
+  "editor.hover.enabled": "on",
 
   // Controls whether the hover should remain visible when mouse is moved over it.
   "editor.hover.sticky": true,
@@ -392,9 +392,6 @@
   // Controls the letter spacing in pixels.
   "editor.letterSpacing": 0,
 
-  // Enables the Code Action lightbulb in the editor.
-  "editor.lightbulb.enabled": true,
-
   // Controls the line height.
   //  - Use 0 to automatically compute the line height from the font size.
   //  - Values between 0 and 8 will be used as a multiplier with the font size.
@@ -418,7 +415,7 @@
   "editor.matchBrackets": "always",
 
   // Controls whether the minimap is hidden automatically.
-  "editor.minimap.autohide": false,
+  "editor.minimap.autohide": "none",
 
   // Controls whether the minimap is shown.
   "editor.minimap.enabled": true,
@@ -461,7 +458,7 @@
   "editor.multiCursorPaste": "spread",
 
   // Controls whether the editor should highlight semantic symbol occurrences.
-  "editor.occurrencesHighlight": true,
+  "editor.occurrencesHighlight": "singleFile",
 
   // Controls whether a border should be drawn around the overview ruler.
   "editor.overviewRulerBorder": true,
@@ -824,7 +821,7 @@
   "editor.useTabStops": true,
 
   // Controls whether completions should be computed based on words in the document.
-  "editor.wordBasedSuggestions": true,
+  "editor.wordBasedSuggestions": "matchingDocuments",
 
   // Controls from which documents word based completions are computed.
   //  - currentDocument: Only suggest words from the active document.
@@ -986,9 +983,6 @@
   //  - focus: Focus side bar if the clicked item is already visible.
   "workbench.activityBar.iconClickBehavior": "toggle",
 
-  // Controls the visibility of the activity bar in the workbench.
-  "workbench.activityBar.visible": true,
-
   // Controls whether to automatically resume available working changes stored in the cloud for the current workspace.
   //  - onReload: Automatically resume available working changes from the cloud on window reload.
   //  - off: Never attempt to resume working changes from the cloud.
@@ -1003,7 +997,7 @@
   "workbench.colorCustomizations": {},
 
   // Specifies the color theme used in the workbench.
-  "workbench.colorTheme": "Catppuccin Mocha"
+  "workbench.colorTheme": "Catppuccin Mocha",
 
   // Controls the number of recently used commands to keep in history for the command palette. Set to 0 to disable command history.
   "workbench.commandPalette.history": 50,
@@ -1050,7 +1044,7 @@
   "workbench.editor.defaultBinaryEditor": "",
 
   // Controls whether to maximize/restore the editor group when double clicking on a tab. This value is ignored when `workbench.editor.showTabs` is disabled.
-  "workbench.editor.doubleClickTabToToggleEditorGroupSizes": true,
+  "workbench.editor.doubleClickTabToToggleEditorGroupSizes": "expand",
 
   // Controls whether opened editors show as preview editors. Preview editors do not stay open, are reused until explicitly set to be kept open (via double-click or editing), and show file names in italics.
   "workbench.editor.enablePreview": false,
@@ -1138,7 +1132,7 @@
   "workbench.editor.showIcons": true,
 
   // Controls whether opened editors should show in tabs or not.
-  "workbench.editor.showTabs": true,
+  "workbench.editor.showTabs": "multiple",
 
   // Controls the layout for when an editor is split in an editor group to be either vertical or horizontal.
   //  - vertical: Editors are positioned from top to bottom.
@@ -1280,7 +1274,7 @@
   "workbench.panel.opensMaximized": "preserve",
 
   // Specifies the preferred color theme for dark OS appearance when `window.autoDetectColorScheme` is enabled.
-  "workbench.preferredDarkColorTheme": "Default Dark Modern",
+  "workbench.preferredDarkColorTheme": "Dark Modern",
 
   // Specifies the preferred color theme used in high contrast dark mode when `window.autoDetectHighContrast` is enabled.
   "workbench.preferredHighContrastColorTheme": "Default High Contrast",
@@ -1289,7 +1283,7 @@
   "workbench.preferredHighContrastLightColorTheme": "Default High Contrast Light",
 
   // Specifies the preferred color theme for light OS appearance when `window.autoDetectColorScheme` is enabled.
-  "workbench.preferredLightColorTheme": "Default Light Modern",
+  "workbench.preferredLightColorTheme": "Light Modern",
 
   // Specifies the product icon theme used.
   //  - Default: Default
@@ -1613,9 +1607,6 @@
   // Controls whether turning on Zen Mode also hides the status bar at the bottom of the workbench.
   "zenMode.hideStatusBar": true,
 
-  // Controls whether turning on Zen Mode also hides workbench tabs.
-  "zenMode.hideTabs": true,
-
   // Controls whether a window should restore to Zen Mode if it was exited in Zen Mode.
   "zenMode.restore": true,
 
@@ -1894,7 +1885,7 @@
   "debug.allowBreakpointsEverywhere": false,
 
   // Automatically show values for variables that are lazily resolved by the debugger, such as getters.
-  "debug.autoExpandLazyVariables": false,
+  "debug.autoExpandLazyVariables": "off",
 
   // Controls whether to confirm when the window closes if there are active debug sessions.
   //  - never: Never confirm.
@@ -3034,7 +3025,7 @@
   //  - true: Download and install updates automatically for all extensions except for those updates are ignored.
   //  - onlyEnabledExtensions: Download and install updates automatically only for enabled extensions except for those updates are ignored. Disabled extensions are not updated automatically.
   //  - false: Extensions are not automatically updated.
-  "extensions.autoUpdate": true,
+  "extensions.autoUpdate": "on",
 
   // When enabled, editors with extension details will be automatically closed upon navigating away from the Extensions View.
   "extensions.closeExtensionDetailsOnViewChange": false,
@@ -3302,9 +3293,6 @@
 
   // Controls whether bold text in the terminal will always use the "bright" ANSI color variant.
   "terminal.integrated.drawBoldTextInBrightColors": true,
-
-  // Controls whether the terminal bell is enabled. This shows up as a visual bell next to the terminal's name.
-  "terminal.integrated.enableBell": false,
 
   // Whether to enable file links in terminals. Links can be slow when working on a network drive in particular because each file link is verified against the file system. Changing this will take effect only in new terminals.
   //  - off: Always off.
@@ -3965,128 +3953,6 @@
     "diffEditor.ignoreTrimWhitespace": false
   },
 
-  // Audio cues
-
-  // Plays a sound when a chat request is made.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.chatRequestSent": "off",
-
-  // Plays a sound on loop while the response is pending.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.chatResponsePending": "auto",
-
-  // Plays a sound on loop while the response has been received.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.chatResponseReceived": "off",
-
-  // Whether or not position changes should be debounced
-  "audioCues.debouncePositionChanges": false,
-
-  // Plays a sound when the focus moves to a deleted line in Accessible Diff Viewer mode or to the next/previous change.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.diffLineDeleted": "auto",
-
-  // Plays a sound when the focus moves to an inserted line in Accessible Diff Viewer mode or to the next/previous change.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.diffLineInserted": "auto",
-
-  // Plays a sound when the focus moves to a modified line in Accessible Diff Viewer mode or to the next/previous change.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.diffLineModified": "auto",
-
-  // Plays a sound when the active line has a breakpoint.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.lineHasBreakpoint": "auto",
-
-  // Plays a sound when the active line has an error.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.lineHasError": "auto",
-
-  // Plays a sound when the active line has a folded area that can be unfolded.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.lineHasFoldedArea": "auto",
-
-  // Plays a sound when the active line has an inline suggestion.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.lineHasInlineSuggestion": "auto",
-
-  // Plays a sound when the active line has a warning.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.lineHasWarning": "off",
-
-  // Plays a sound when trying to read a line with inlay hints that has no inlay hints.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.noInlayHints": "auto",
-
-  // Plays a sound when a notebook cell execution is successfully completed.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.notebookCellCompleted": "auto",
-
-  // Plays a sound when a notebook cell execution fails.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.notebookCellFailed": "auto",
-
-  // Plays a sound when the debugger stopped on a breakpoint.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.onDebugBreak": "auto",
-
-  // Plays a sound when a task is completed.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.taskCompleted": "auto",
-
-  // Plays a sound when a task fails (non-zero exit code).
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.taskFailed": "auto",
-
-  // Plays a sound when a terminal command fails (non-zero exit code).
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.terminalCommandFailed": "auto",
-
-  // Plays a sound when terminal Quick Fixes are available.
-  //  - auto: Enable audio cue when a screen reader is attached.
-  //  - on: Enable audio cue.
-  //  - off: Disable audio cue.
-  "audioCues.terminalQuickFix": "auto",
-
-  // The volume of the audio cues in percent (0-100).
-  "audioCues.volume": 70,
-
   // Remote
 
   // The name under which the remote tunnel access is registered. If not set, the host name is used.
@@ -4353,7 +4219,7 @@
   "git.ignoreWindowsGit27Warning": false,
 
   // Controls when to show commit message input validation.
-  "git.inputValidation": "warn",
+  "git.inputValidation": true,
 
   // Controls the commit message length threshold for showing a warning.
   "git.inputValidationLength": 72,
@@ -4656,5 +4522,71 @@
   // Controls whether 'Peek References' or 'Find References' is invoked when selecting CodeLens references.
   //  - peek: Show references in peek editor.
   //  - view: Show references in separate view.
-  "references.preferredLocation": "peek"
+  "references.preferredLocation": "peek",
+  "accessibility.signalOptions.volume": 70,
+  "accessibility.signalOptions.debouncePositionChanges": false,
+  "accessibility.signals.lineHasError": {
+    "sound": "auto"
+  },
+  "accessibility.signals.lineHasWarning": {
+    "sound": "off"
+  },
+  "accessibility.signals.lineHasFoldedArea": {
+    "sound": "auto"
+  },
+  "accessibility.signals.lineHasBreakpoint": {
+    "sound": "auto"
+  },
+  "accessibility.signals.lineHasInlineSuggestion": {
+    "sound": "auto"
+  },
+  "accessibility.signals.terminalQuickFix": {
+    "sound": "auto"
+  },
+  "accessibility.signals.onDebugBreak": {
+    "sound": "auto"
+  },
+  "accessibility.signals.noInlayHints": {
+    "sound": "auto"
+  },
+  "accessibility.signals.taskCompleted": {
+    "sound": "auto"
+  },
+  "accessibility.signals.taskFailed": {
+    "sound": "auto"
+  },
+  "accessibility.signals.terminalCommandFailed": {
+    "sound": "auto"
+  },
+  "accessibility.signals.notebookCellCompleted": {
+    "sound": "auto"
+  },
+  "accessibility.signals.notebookCellFailed": {
+    "sound": "auto"
+  },
+  "accessibility.signals.diffLineInserted": {
+    "sound": "auto"
+  },
+  "accessibility.signals.diffLineDeleted": {
+    "sound": "auto"
+  },
+  "accessibility.signals.diffLineModified": {
+    "sound": "auto"
+  },
+  "accessibility.signals.chatRequestSent": {
+    "sound": "off"
+  },
+  "accessibility.signals.chatResponseReceived": {
+    "sound": "off"
+  },
+  "accessibility.signals.progress": {
+    "sound": "auto"
+  },
+  "workbench.editor.tabActionLocation": "right",
+  "zenMode.showTabs": "single",
+  "testing.automaticallyOpenTestResults": "openOnTestStart",
+  "accessibility.signals.terminalBell": {
+    "sound": "off"
+  },
+  "terminal.integrated.enableVisualBell": false
 }
