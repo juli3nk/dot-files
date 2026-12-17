@@ -1,4 +1,4 @@
 
-if [ ! -f "${HOME}/.local/bin/mise" ]; then return ; fi
+command -v mise > /dev/null || { return ; }
 
-eval "$(~/.local/bin/mise activate bash)"
+eval "$(mise activate bash)"

@@ -52,6 +52,7 @@ templates:
       - '.shell_custom.d/dockerfunc.sh'
       - '.shell_custom.d/fzf.sh'
       - '.shell_custom.d/git.sh'
+      - '.shell_custom.d/libvirtd.sh'
       - '.shell_custom.d/mise.sh'
       - '.shell_custom.d/sshagent.sh'
   gui:
